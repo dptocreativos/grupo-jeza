@@ -39,16 +39,16 @@
   content:"";
   position:absolute;
 
-  width:250px;
+  width:230px;
   max-width:90%;
-  height:100px;
+  aspect-ratio:1 / 1;
 
   background-image:url("https://static.wixstatic.com/media/ca65cb_29dafa028b404c6285be0aa772513308~mv2.png");
   background-size:contain;
   background-repeat:no-repeat;
   background-position:center;
 
-  top:calc(50% - 70px - 50px); 
+  top:calc(50% - 70px - 115px);
 
   opacity:0;
   transform:translateY(10px);
